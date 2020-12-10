@@ -1,1 +1,1 @@
-友情链接： [中移物联网](http://iot.10086.cn/) | [OneNET](https://open.iot.10086.cn/)
+链接： [中移物联网](http://iot.10086.cn/) | [OneNET](https://open.iot.10086.cn/)
