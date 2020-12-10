@@ -8,7 +8,7 @@ OneNET平台支持多种设备接入协议，提供如EDP、MQTT、Modbus、HTTP
 
 SDK设计基于功能分层，基本应用框架如下图所示：
 
-![SDK使用说明_框架](images\SDK使用说明_框架.png)
+![SDK使用说明_框架](images\userguide_1.png)
 
 其中：
 
